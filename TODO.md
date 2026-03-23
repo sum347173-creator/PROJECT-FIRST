@@ -1,0 +1,1 @@
+# TODO: Run the Project (Live Server)\n\n1. ✅ Understand project files.\n2. ✅ Opened HTML in browsers.\n3. ✅ Fixed filename mismatches in colourchanger/index.html.\n4. ✅ Started live server: npx serve in 01.project/ at http://localhost:8000 (Node.js).\n5. ✅ Test: Open http://localhost:8000, click buttons - background changes with live reload.\n6. ✅ Complete.
